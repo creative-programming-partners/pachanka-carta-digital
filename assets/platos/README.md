@@ -10,23 +10,10 @@ subir la foto con el nombre correcto.
 - Tamaño: **800 × 1067 px**, alrededor de 150 KB
 - Son las mismas que usa la landing, en `pachanka-landing-v3/assets/platos/`
 
-## Ya tienen foto (25)
+## Ya tienen foto (58)
 
-`arroz-con-mariscos` · `arroz-cremoso-lomo` · `asado-de-tira` · `brownie-helado` ·
-`carapulcra-sopa-seca` · `causa-acevichada` · `ceviche-pachanka` · `chanchito-caja-china` ·
-`chaufa-amazonico` · `duo-marino` · `ensalada-cesar` · `ensalada-pachanka` ·
-`ensalada-parrillera` · `fetuccini-fruto-di-mari` · `fetuccini-huancaina-strogonoff` ·
-`frejoles-seco-cabrito` · `langostinos-al-panko` · `leche-de-tigre` · `lomo-saltado` ·
-`milanesa-kids` · `pechuga-a-la-plancha` · `spaguetti-alfredo` · `tacu-tacu-a-lo-pobre` ·
-`tacu-tacu-mar-y-tierra` · `tallarin-carretillero-pollo`
+`ceviche-pachanka` · `causa-acevichada` · `causa-lomo-saltado` · `leche-de-tigre` · `langostinos-al-panko` · `chicharron-de-pollo` · `piqueo-pachanka` · `tequenos-criollos` · `tequenos-de-queso` · `salchipapa-pachanka` · `salchipapa-crispy` · `alitas-bbq` · `alitas-bufalo` · `alitas-broaster` · `alitas-acevichadas` · `hamburguesa-francesa` · `cheese-burger` · `hamburguesa-royal` · `lomo-saltado` · `pollo-saltado` · `tallarin-carretillero-pollo` · `chaufa-de-carne` · `chaufa-de-pollo` · `spaghetti-al-pesto` · `pechuga-a-la-plancha` · `bisteck-a-lo-pobre` · `tacu-tacu-a-lo-pobre` · `arroz-cremoso-lomo` · `asado-de-tira` · `fetuccini-huancaina-strogonoff` · `chaufa-chancho-cilindro` · `fetuccini-crema-milanesa` · `chaufa-amazonico` · `milanesa-strogonoff` · `arroz-con-mariscos` · `tacu-tacu-a-lo-macho` · `tacu-tacu-mar-y-tierra` · `trio-marino` · `duo-marino` · `fetuccini-fruto-di-mari` · `chanchito-caja-china` · `carapulcra-sopa-seca` · `frejoles-seco-cabrito` · `ensalada-pachanka` · `ensalada-parrillera` · `ensalada-cesar` · `milanesa-kids` · `spaguetti-alfredo` · `picarones-helado` · `brownie-helado` · `cheesecake-fresa` · `pachanka-citrius` · `pachanka-punch` · `pachanka-pasion` · `love-sour` · `jack-tropical` · `nectar-amazonico` · `luna-andina`
 
-## Faltan (6)
+Todos los platos con descripción tienen foto.
 
-| Categoría | Plato | Archivo |
-| --- | --- | --- |
-| Nuestros clásicos | Spaghetti al pesto con churrasco o milanesa | `spaghetti-al-pesto.jpg` |
-| Criollo fusión | Milanesa strogonoff | `milanesa-strogonoff.jpg` |
-| Del mar a tu plato | Trío marino | `trio-marino.jpg` |
-| Postres | Cheesecake de fresa | `cheesecake-fresa.jpg` |
-| Postres | Pie de limón | `pie-de-limon.jpg` |
-| Postres | Picarones con helado | `picarones-helado.jpg` |
+Las bebidas, las guarniciones y el bar van en lista simple, sin foto.

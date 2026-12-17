@@ -14,7 +14,7 @@ window.PK_TEXTOS = window.PK_TEXTOS || {};
 PK_TEXTOS.es = {
   mensajes: {
     title: 'Carta — Pachanka Restaurant, comida criolla y fusión en Jesús María',
-    desc: 'Carta del restaurante Pachanka, criollo y fusión en Jesús María, Lima: entradas, clásicos criollos, del mar, especiales de fin de semana, postres y bebidas.',
+    desc: 'Carta del restaurante Pachanka, criollo y fusión en Jesús María, Lima: entradas, piqueos, clásicos criollos, del mar, especialidades de la casa, postres, bebidas y cócteles.',
     see: 'Ver el plato', of: 'de', photoOf: 'Foto de',
     results: n => n === 1 ? '1 plato encontrado' : n + ' platos encontrados'
   }

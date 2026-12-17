@@ -50,7 +50,7 @@ PK_TEXTOS.en = {
   // Textos que arma el JavaScript
   mensajes: {
     title: 'Menu — Pachanka Restaurant, criollo and fusion food in Jesús María',
-    desc: 'Menu of Pachanka, a criollo and fusion restaurant in Jesús María, Lima: starters, criollo classics, seafood, weekend specials, desserts and drinks.',
+    desc: 'Menu of Pachanka, a criollo and fusion restaurant in Jesús María, Lima: starters, bites to share, criollo classics, seafood, house specialties, desserts, drinks and cocktails.',
     see: 'See the dish', of: 'of', photoOf: 'Photo of',
     results: n => n === 1 ? '1 dish found' : n + ' dishes found'
   }

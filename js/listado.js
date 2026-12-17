@@ -42,7 +42,8 @@ export function pintarCarta(filtro) {
       shown += items.length;
       // Hay grupos sin título, cuyos platos van sueltos en su categoría
       const titulo = nameOf(g);
-      const title = titulo ? `<h3 class="grp">${esc(titulo)}</h3>` : '';
+      const title = (titulo ? `<h3 class="grp">${esc(titulo)}</h3>` : '')
+        + (g.nota ? `<p class="grp-note">${esc(nameOf(g.nota))}</p>` : '');
       const cards = items.some(d => d.des);
       return title + (cards
         ? `<div class="dishes">${items.map(ficha).join('')}</div>`
