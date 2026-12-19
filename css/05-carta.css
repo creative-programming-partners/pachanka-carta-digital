@@ -25,6 +25,8 @@
 .dish-thumb{position:relative;width:clamp(86px,9vw,112px);aspect-ratio:1;border-radius:10px;overflow:hidden;
   background:var(--elev) url("../assets/img/grain.png");display:grid;place-items:center;flex:0 0 auto}
 .dish-thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:transform .7s var(--ease-out),opacity .45s ease}
+/* En estas fotos el plato está en la parte baja: la miniatura se recorta desde ahí para no cortarlo. */
+.dish-thumb img:is([src*="/trio-marino."],[src*="/salchipapa-crispy."],[src*="/chicharron-de-pollo."]){object-position:50% 90%}
 .dish-thumb.has-photo img{opacity:1}
 .dish-thumb.has-photo .ph-mark{display:none}
 .ph-mark{font-family:var(--f-mark);font-size:clamp(28px,3vw,38px);line-height:1;color:rgba(223,161,89,.45)}
